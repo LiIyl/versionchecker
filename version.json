@@ -104,6 +104,12 @@
     "message": "",
     "fixmessage": ""
   },
+  "Azazel_drag":{
+    "version": "1.0.0",
+    "warning": false,
+    "message": "",
+    "fixmessage": ""
+  },
 
   "Free": {},
   "Skateboard": {
