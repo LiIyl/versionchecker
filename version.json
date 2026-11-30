@@ -181,6 +181,12 @@
     "warning": false,
     "message": ""
   },
+  "404": {
+    "version": "1.0.0",
+    "status": "未検出",
+    "warning": false,
+    "message": ""
+  },
   "ZeroSpoofer": {
     "version": "1.0.0",
     "status": "未検出",
