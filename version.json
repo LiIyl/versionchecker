@@ -110,6 +110,12 @@
     "message": "",
     "fixmessage": ""
   },
+  "Azazel_MilitaryConvoy":{
+    "version": "1.0.0",
+    "warning": false,
+    "message": "",
+    "fixmessage": ""
+  },
 
   "Free": {},
   "Skateboard": {
