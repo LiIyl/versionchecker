@@ -125,6 +125,13 @@
     "fixmessage": "",
     "updateManifest": "https://azazel.main.jp/updates/Skateboard/1.0.1/files.json"
   },
+  "Azazel_Watch": {
+    "version": "1.0.0",
+    "warning": false,
+    "message": "",
+    "fixmessage": "",
+    "updateManifest": "https://azazel.main.jp/updates/Azazel_Watch/1.0.1/files.json"
+  },
   "r_trade": {
     "version": "1.2.0",
     "warning": true,
