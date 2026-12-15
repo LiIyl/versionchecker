@@ -132,6 +132,13 @@
     "fixmessage": "",
     "updateManifest": "https://azazel.main.jp/updates/Azazel_Watch/1.0.1/files.json"
   },
+  "AzazelAdminMenu_V2_Free": {
+    "version": "1.0.0",
+    "warning": false,
+    "message": "",
+    "fixmessage": "",
+    "updateManifest": "https://azazel.main.jp/updates/AzazelAdminMenu_V2_Free/1.0.1/files.json"
+  },
   "r_trade": {
     "version": "1.2.0",
     "warning": true,
